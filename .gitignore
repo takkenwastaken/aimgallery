@@ -1,0 +1,10 @@
+# IDEs
+.idea/
+.vscode/
+
+# Build
+.vite/
+out/
+
+# Node
+node_modules/

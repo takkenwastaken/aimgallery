@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>aimgallery</title>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" src="/src/renderer.ts"></script>
+  </head>
+  <body>
+    <header>
+      <button id="open">
+        <img src="/open.svg" alt="Open">
+      </button>
+      <div id="listing">
+        <div id="images" class="inner"></div>
+      </div>
+    </header>
+    <main>
+      <div id="display"></div>
+      <div id="stats">
+        <div class="segment" data-stat="positive">
+          <p>Positive Prompt</p>
+          <div class="field">
+            <span class="inner" data-role="content"></span>
+            <img class="copy" src="/copy.svg" alt="Copy" data-role="copy">
+          </div>
+        </div>
+        <div class="segment" data-stat="negative">
+          <p>Negative Prompt</p>
+          <div class="field">
+            <span class="inner" data-role="content"></span>
+            <img class="copy" src="/copy.svg" alt="Copy" data-role="copy">
+          </div>
+        </div>
+        <div class="twobythree" data-stat="seed">
+          <div class="segment">
+            <p>Seed</p>
+            <div class="field">
+              <span class="inner" data-role="content"></span>
+              <img class="copy" src="/copy.svg" alt="Copy" data-role="copy">
+            </div>
+          </div>
+          <div class="segment" data-stat="guidance">
+            <p>Guidance</p>
+            <div class="field">
+              <span class="inner" data-role="content"></span>
+              <img class="copy" src="/copy.svg" alt="Copy" data-role="copy">
+            </div>
+          </div>
+          <div class="segment" data-stat="clipSkip">
+            <p>CLIP Skip</p>
+            <div class="field">
+              <span class="inner" data-role="content"></span>
+              <img class="copy" src="/copy.svg" alt="Copy" data-role="copy">
+            </div>
+          </div>
+          <div class="segment" data-stat="steps">
+            <p>Steps</p>
+            <div class="field">
+              <span class="inner" data-role="content"></span>
+              <img class="copy" src="/copy.svg" alt="Copy" data-role="copy">
+            </div>
+          </div>
+          <div class="segment" data-stat="checkpoint">
+            <p>Checkpoint</p>
+            <div class="field">
+              <span class="inner" data-role="content"></span>
+              <img class="copy" src="/copy.svg" alt="Copy" data-role="copy">
+            </div>
+          </div>
+          <div class="segment" data-stat="loras">
+            <p>LORAs</p>
+            <div class="field">
+              <span class="inner" data-role="content"></span>
+              <img class="copy" src="/copy.svg" alt="Copy" data-role="copy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

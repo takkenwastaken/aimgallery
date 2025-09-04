@@ -1,0 +1,237 @@
+
+:root {
+  color-scheme: dark only;
+  font-family: system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  background: #222;
+  color: #fefefe;
+}
+
+html, body {
+  margin: 0;
+  box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: clip;
+  font-size: 12px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  margin: 0;
+  padding: 0.5em;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+#open {
+  padding: 0.5em;
+  border-radius: 0.8em;
+  background: #288;
+  border: none;
+  cursor: pointer;
+}
+
+#open img {
+  width: 2.4em;
+  margin: 1em;
+  aspect-ratio: 1/1;
+  object-fit: contain;
+  object-position: center center;
+  filter: invert(1);
+}
+
+#listing {
+  margin-left: 0.5em;
+  margin-right: 1em;
+  flex-grow: 1;
+  overflow-x: auto;
+  position: relative;
+  background-color: #111;
+  padding: 0.25em;
+  border-radius: 0.8em;
+}
+
+#listing .inner {
+  width: 100%;
+  height: 100%;
+  overflow-x: visible;
+  display: flex;
+  flex-direction: row;
+  gap: 0.2em;
+  justify-content: space-around;
+}
+
+figure {
+  margin: 0;
+  padding: 0;
+  width: 8em;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  user-select: none;
+  background-color: #0000;
+  transition-property: background-color;
+  transition-duration: 200ms;
+  transition-timing-function: ease-in-out;
+  border-radius: 0.8em;
+  overflow: visible;
+}
+
+figure:hover {
+  background-color: #333;
+}
+
+figure.selected {
+  background-color: #244;
+}
+
+figure div {
+  flex-grow: 1;
+  width: 100%;
+  position: relative;
+}
+
+figure div img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  transform: scale(1);
+  transform-origin: center top;
+  z-index: 5;
+  transition-property: transform;
+  transition-duration: 50ms;
+  transition-timing-function: ease-in-out;
+}
+
+figure:hover div img {
+  transform: scale(1.425);
+}
+
+figure.selected:hover div img {
+  transform: scale(1);
+}
+
+figure p {
+  text-align: center;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  margin: 0;
+  height: 1.4em;
+  opacity: 0.5;
+  transition-property: opacity;
+  transition-duration: 50ms;
+  transition-timing-function: ease-in-out;
+}
+
+figure:hover p {
+  opacity: 0;
+}
+
+figure.selected:hover p {
+  opacity: 0.5;
+}
+
+main {
+  flex-grow: 1;
+  margin: 0.5em;
+  margin-top: 0;
+  gap: 0.5em;
+  display: flex;
+  flex-direction: row;
+}
+
+#display {
+  flex-grow: 1;
+  background: #000;
+  border-radius: 0.8em;
+  pointer-events: none;
+  user-select: none;
+  position: relative;
+}
+
+#display img {
+  position: absolute;
+  top: 0.8em;
+  left: 0.8em;
+  width: calc(100% - 1.6em);
+  height: calc(100% - 1.6em);
+  object-fit: contain;
+  object-position: center center;
+}
+
+#stats {
+  background: #111;
+  border-radius: 0.8em;
+  padding: 0.8em;
+  width: 50vw;
+  display: grid;
+  grid-template-columns: auto;
+  grid-template-rows: 25% 25% auto;
+  gap: 0.5em;
+}
+
+#stats p {
+  margin: 0;
+  margin-bottom: 0.25em;
+  font-weight: bold;
+}
+
+#stats .field {
+  display: block;
+  background-color: #444;
+  border-radius: 0.2em;
+  position: relative;
+}
+
+#stats .field .inner {
+  position: absolute;
+  top: 0.2em;
+  left: 0.2em;
+  width: calc(100% - 0.2em);
+  height: calc(100% - 0.2em);
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#stats .field .copy {
+  position: absolute;
+  right: 0.25em;
+  bottom: 0.25em;
+  cursor: pointer;
+  height: 1.25em;
+  filter: invert(1);
+}
+
+.segment {
+  display: flex;
+  flex-direction: column;
+}
+
+.segment > :last-child {
+  flex-grow: 1;
+}
+
+.twobythree {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto auto;
+  gap: 0.5em;
+}
